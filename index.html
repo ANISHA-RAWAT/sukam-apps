@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sukam Apps</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1530;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 20px}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);margin-bottom:40px;background:linear-gradient(90deg,#3aa0ff,#29e0e0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(220px,300px));gap:24px}
+.card{background:#132247;border:1px solid #2a4a8a;border-radius:16px;padding:36px 20px;text-align:center;font-size:1.3rem;font-weight:600;box-shadow:0 0 18px rgba(58,160,255,.25);transition:transform .3s,box-shadow .3s;animation:up .6s ease both}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 30px rgba(41,224,224,.55)}
+.card:nth-child(2){animation-delay:.1s}.card:nth-child(3){animation-delay:.2s}.card:nth-child(4){animation-delay:.3s}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h1>Sukam Apps</h1>
+<div class="grid">
+<div class="card">CRM</div>
+<div class="card">Call Center</div>
+<div class="card">IVR</div>
+<div class="card">Tally on Cloud</div>
+</div>
+</body>
+</html>
